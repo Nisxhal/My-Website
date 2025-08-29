@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nischal Nepali's ePortfolio showcasing full stack development skills">
+  <meta name="keywords" content="full stack, html, css, bootstrap, javascript">
+  <meta name="author" content="Nischal Nepali">
+  <meta name="theme-color" content="#0d6efd">
+  <title>🌐 Nischal Nepali's ePortfolio - Full Stack</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">🌐 Nischal Nepali's ePortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html">Full Stack</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="html.html">HTML</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="css.html">CSS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="javascript.html">JavaScript</a>
+          </li>
+        </ul>
+        <button class="btn btn-outline-light login-btn" data-bs-toggle="modal" data-bs-target="#loginModal" aria-label="Open login modal">Login</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="text-center">
+    <h1 class="animate__animated animate__fadeInDown">What is Full Stack Development?</h1>
+    <p class="animate__animated animate__fadeInUp">Mastering the art and science of building complete web applications</p>
+    <a href="#definition" class="btn btn-light animate__animated animate__pulse">Learn More</a>
+  </header>
+
+  <main class="container my-5">
+    <div class="row g-4">
+      <section class="col-md-6" id="definition">
+        <div class="card definition-card animate__animated animate__fadeInLeft">
+          <div class="card-body">
+            <h2 class="card-title">Definition</h2>
+            <p>Full Stack Development involves creating both the front-end (user interface, client-side) and back-end (server, database, logic) of web applications. A full stack developer is a versatile professional who can design user-friendly interfaces, manage server-side logic, and handle data persistence.</p>
+            <p><strong>Front-End:</strong> Technologies like HTML (structure), CSS (styling), JavaScript (interactivity), and frameworks like React, Vue, or Bootstrap for responsive design.</p>
+            <p><strong>Back-End:</strong> Server-side languages (Node.js, Python with Django/Flask, Ruby on Rails, PHP) and databases (MongoDB, MySQL, PostgreSQL). APIs (REST, GraphQL) connect front-end to back-end.</p>
+            <p><strong>Popular Stacks:</strong> MERN (MongoDB, Express.js, React, Node.js), MEAN (MongoDB, Express.js, Angular, Node.js), LAMP (Linux, Apache, MySQL, PHP), JAMstack (JavaScript, APIs, Markup).</p>
+            <a href="html.html" class="btn btn-primary" aria-label="Explore technology stacks">Explore Stacks</a>
+          </div>
+        </div>
+      </section>
+      <section class="col-md-6">
+        <div class="card advantages-card animate__animated animate__fadeInRight">
+          <div class="card-body">
+            <h2 class="card-title">Advantages</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Versatility: Work across the entire stack, from UI to database.</li>
+              <li class="list-group-item">Efficiency: Streamlined workflows for small teams or startups.</li>
+              <li class="list-group-item">Integration: Seamless front-end/back-end communication for robust apps.</li>
+              <li class="list-group-item">Problem-Solving: End-to-end ownership simplifies debugging and optimization.</li>
+              <li class="list-group-item">Career Opportunities: High demand in cloud computing, DevOps, and microservices.</li>
+            </ul>
+            <a href="#example" class="btn btn-success" aria-label="Learn why full stack development is valuable">Why Full Stack?</a>
+          </div>
+        </div>
+      </section>
+      <section class="col-md-6">
+        <div class="card disadvantages-card animate__animated animate__fadeInLeft">
+          <div class="card-body">
+            <h2 class="card-title">Disadvantages</h2>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Broad Skillset: Mastering multiple technologies can be overwhelming.</li>
+              <li class="list-group-item">Depth vs. Breadth: May lack specialization compared to front-end or back-end experts.</li>
+              <li class="list-group-item">Rapid Evolution: Constant updates demand continuous learning.</li>
+              <li class="list-group-item">Complexity: Managing security and performance across both ends is challenging.</li>
+            </ul>
+            <a href="#advanced" class="btn btn-danger" aria-label="Learn how to overcome challenges">Overcome Challenges</a>
+          </div>
+        </div>
+      </section>
+      <section class="col-md-6" id="example">
+        <div class="card example-card animate__animated animate__fadeInRight">
+          <div class="card-body">
+            <h2 class="card-title">Example</h2>
+            <p>This ePortfolio demonstrates front-end technologies (HTML, CSS, Bootstrap, JavaScript). A full stack version would include a Node.js back-end with Express.js, MongoDB for data storage, and JWT for authentication.</p>
+            <p><strong>Full Stack Flow:</strong></p>
+            <img src="https://placehold.co/600x400" alt="Full Stack Flow Diagram" class="img-fluid mb-3">
+            <div class="d-flex justify-content-around">
+              <div class="p-2 border">Front-End</div>
+              <div class="p-2 border">Back-End</div>
+              <div class="p-2 border">Database</div>
+            </div>
+            <p>Explanation: The front-end sends HTTP requests (e.g., via Fetch API) to the back-end, which processes logic and queries the database, returning data for dynamic rendering.</p>
+            <a href="#footer" class="btn btn-warning" aria-label="View full stack flow">See Flow</a>
+          </div>
+        </div>
+      </section>
+      <section class="col-12" id="advanced">
+        <div class="card advanced-card animate__animated animate__fadeInUp">
+          <div class="card-body">
+            <h2 class="card-title">Advanced Topics & Best Practices</h2>
+            <p><strong>DevOps:</strong> Use Docker for containerization, Kubernetes for orchestration, and CI/CD pipelines (GitHub Actions, Jenkins) for deployment.</p>
+            <p><strong>Security:</strong> Implement OWASP guidelines, sanitize inputs, use HTTPS, and secure APIs with JWT or OAuth.</p>
+            <p><strong>Performance:</strong> Optimize with caching (Redis), load balancing (NGINX), and lazy loading. Use serverless architectures (AWS Lambda) for scalability.</p>
+            <p><strong>Testing:</strong> Unit tests (Jest), integration tests, and end-to-end testing (Cypress). Monitor with tools like New Relic.</p>
+            <p><strong>AI Integration:</strong> Use TensorFlow.js for client-side AI or API calls to services like OpenAI for personalization and chatbots.</p>
+            <a href="javascript.html" class="btn btn-secondary" aria-label="Explore advanced insights">Advanced Insights</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="loginModalLabel">Login</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <form id="loginForm">
+            <div class="mb-3">
+              <label for="username" class="form-label">Username:</label>
+              <input type="text" class="form-control" id="username" required aria-describedby="usernameHelp">
+              <div id="usernameHelp" class="form-text">Use "admin" for demo login.</div>
+            </div>
+            <div class="mb-3">
+              <label for="password" class="form-label">Password:</label>
+              <input type="password" class="form-control" id="password" required aria-describedby="passwordHelp">
+              <div id="passwordHelp" class="form-text">Use "pass" for demo login.</div>
+            </div>
+            <button type="submit" class="btn btn-primary">Login</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container my-5">
+    <div class="d-flex justify-content-between">
+      <a href="javascript.html" class="btn btn-outline-secondary" aria-label="Previous: JavaScript">Previous: JavaScript</a>
+      <a href="html.html" class="btn btn-outline-primary" aria-label="Next: HTML">Next: HTML</a>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-light py-5" aria-label="Site footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h3>About Me</h3>
+          <p>Nischal Nepali | Full Stack Developer Enthusiast</p>
+          <p>All work is my own. Created for CET138 Assignment 1 by Nischal Nepali.</p>
+        </div>
+        <div class="col-md-4">
+          <h3>Quick Links</h3>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-decoration-none">> Full Stack</a></li>
+            <li><a href="html.html" class="text-decoration-none">> HTML</a></li>
+            <li><a href="css.html" class="text-decoration-none">> CSS</a></li>
+            <li><a href="bootstrap.html" class="text-decoration-none">> Bootstrap</a></li>
+            <li><a href="javascript.html" class="text-decoration-none">> JavaScript</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:nischal.nepali@example.com" class="text-decoration-none">nischal.nepali@example.com</a></p>
+          <p>Phone: +977 (123) 456-7890</p>
+          <div>
+            <a href="https://twitter.com" class="me-3" aria-label="Twitter profile"><i class="bi bi-twitter"></i></a>
+            <a href="https://linkedin.com" class="me-3" aria-label="LinkedIn profile"><i class="bi bi-linkedin"></i></a>
+            <a href="https://github.com" class="me-3" aria-label="GitHub profile"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="bg-light">
+      <p class="text-center mb-0">© <span id="copyright-year"></span> Nischal Nepali's ePortfolio | Designed with ❤️ using HTML, CSS, Bootstrap, and JavaScript</p>
+      <p class="text-center mb-0">Built with modern web standards | <a href="#top" class="text-decoration-none">Back to Top</a></p>
+    </div>
+  </footer>
+</body>
+</html>
